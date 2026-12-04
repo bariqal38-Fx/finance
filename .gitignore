@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+finance-journal-pro.zip
+finance-journal-pro-safe.zip
+ADMIN_PASSWORD_BARU.txt
+*.pem
+*.key
